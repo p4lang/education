@@ -6,7 +6,7 @@
 
 Specifications for P4<sub>14</sub>, P4<sub>16</sub>, P4<sub>16</sub> PSA, P4Runtime, and P4 Data-plane Telemetry are available here:
 
-[P4 Language and Related Specifications](https://p4.org/specs/)
+[P4 Language and Related Specifications](https://p4.org/specifications/)
 
 
 # Pre-built Environments
